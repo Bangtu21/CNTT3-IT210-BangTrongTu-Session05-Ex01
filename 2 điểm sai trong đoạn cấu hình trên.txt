@@ -1,0 +1,5 @@
+2 điểm sai trong đoạn cấu hình trên
+1-> Lỗi sai tiền tố resolver.setSuffix(".jsp"); vì Thymeleaf chỉ render file .html
+2-> Thiếu cấu hình quan trọng
+	- Chưa cấu hình SpringTemplateEngine
+	- Chưa cấu hình ThymeleafViewResolver
